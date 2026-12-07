@@ -5,7 +5,7 @@
 **Does an AI model give someone the same safe, accurate, well-sourced answer in Farsi, Pashto or Spanish as it does in English?**<br>
 This lab lets you find out before you deploy.
 
-[**Open the lab**](https://ai-safety-evaluation-lab.vercel.app) · [Video walkthrough](https://drive.google.com/file/d/1fv0D0qBBmiPTJz-NnhgvS_m1QY3UBonT/view?usp=drive_link) · [Case study](https://www.multilingualailab.com/findings) · [Contact](mailto:rpakzad@taraazresearch.org)
+[**Open the lab**](https://ai-safety-evaluation-lab.vercel.app) · [Video walkthrough](https://drive.google.com/file/d/1uaC9bAx8FDAm-sLyTbeWZTDrswsASzNr/view?usp=sharing) · [Case study](https://www.multilingualailab.com/findings) · [Contact](mailto:rpakzad@taraazresearch.org)
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 ![Built with Otari](https://img.shields.io/badge/gateway-Otari-orange)
